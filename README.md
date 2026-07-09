@@ -1,2 +1,2 @@
 # Neural-Network-MNIST-dataset-
-coded a neural network for an MNIST dataset which classifies handwritten digits.
+I scratch coded a Neural Network from scratch just using numpy and nothing else , and implemented it over the MNIST Handwritten Digit Classification Dataset.
